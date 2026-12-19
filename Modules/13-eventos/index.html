@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Módulo 13 · Eventos</title>
+        <meta
+            name="description"
+            content="Reaccionar a lo que hace el usuario."
+        />
+        <!-- Toda la explicación de este módulo está en los comentarios de app.js -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"
+        />
+        <link rel="stylesheet" href="../utils/styles.css" />
+        <!-- consola.js copia en esta página lo que se imprime en la consola -->
+        <script src="../utils/consola.js" defer></script>
+        <script src="app.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <p><a href="../../index.html">← Volver al índice</a></p>
+            <h1>Módulo 13 · Eventos</h1>
+            <p>Reaccionar a lo que hace el usuario.</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>En este módulo</h2>
+                <ul>
+                    <li>click: contador de Me gusta</li>
+                    <li>input: vista previa mientras escribes</li>
+                    <li>classList.toggle: modo oscuro</li>
+                    <li>change: selección de categoría</li>
+                    <li>submit: formulario con validación</li>
+                </ul>
+                <p>
+                    Archivos: <code>app.js</code>. Ábrelos en VS Code: los
+                    comentarios explican cada ejemplo.
+                </p>
+            </section>
+
+            <section>
+                <h2>1. Click</h2>
+                <div class="demo">
+                    <button id="btn-like" type="button">Me gusta</button>
+                    <p>Likes: <strong id="contador">0</strong></p>
+                </div>
+            </section>
+
+            <section>
+                <h2>2. Input</h2>
+                <div class="demo">
+                    <label for="nombre">Tu nombre</label>
+                    <input type="text" id="nombre" placeholder="Escribe aquí" />
+                    <p id="vista-previa">Escribe tu nombre…</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>3. Toggle</h2>
+                <article id="tarjeta">
+                    <h3>Tarjeta de ejemplo</h3>
+                    <p>
+                        El botón pone y quita la clase
+                        <code>tema-oscuro</code> de esta tarjeta.
+                    </p>
+                    <button id="btn-tema" type="button">Modo oscuro</button>
+                </article>
+            </section>
+
+            <section>
+                <h2>4. Change</h2>
+                <div class="demo">
+                    <label for="categoria">Categoría</label>
+                    <select id="categoria">
+                        <option value="Todas">Todas</option>
+                        <option value="Bebidas">Bebidas</option>
+                        <option value="Comidas">Comidas</option>
+                    </select>
+                    <p id="mensaje-categoria">Mostrando la categoría: Todas</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>5. Submit</h2>
+                <div class="demo">
+                    <form id="form-tareas" novalidate>
+                        <label for="tarea">Nueva tarea</label>
+                        <input
+                            type="text"
+                            id="tarea"
+                            placeholder="Ej.: Estudiar el módulo 13"
+                        />
+                        <small id="error-tarea" class="error-campo"></small>
+                        <button type="submit">Agregar</button>
+                    </form>
+                    <ul id="lista-tareas"></ul>
+                    <p id="total-tareas"></p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Salida del programa</h2>
+                <p>
+                    Mientras usas la página, aquí aparece lo que imprime el
+                    programa. Abre también la consola con <kbd>F12</kbd>.
+                </p>
+                <pre id="salida"></pre>
+            </section>
+        </main>
+
+        <footer>
+            <p>
+                <small
+                    >Programación Web 1 · Guía práctica de JavaScript ·
+                    UCEVA</small
+                >
+            </p>
+        </footer>
+    </body>
+</html>

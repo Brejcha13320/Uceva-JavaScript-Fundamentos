@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Módulo 14 · Asincronía y fetch</title>
+        <meta
+            name="description"
+            content="Esperar tareas y pedir datos en JSON."
+        />
+        <!-- Toda la explicación de este módulo está en los comentarios de app.js -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"
+        />
+        <link rel="stylesheet" href="../utils/styles.css" />
+        <!-- consola.js copia en esta página lo que se imprime en la consola -->
+        <script src="../utils/consola.js" defer></script>
+        <script src="app.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <p><a href="../../index.html">← Volver al índice</a></p>
+            <h1>Módulo 14 · Asincronía y fetch</h1>
+            <p>Esperar tareas y pedir datos en JSON.</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>En este módulo</h2>
+                <ul>
+                    <li>setTimeout y el orden de ejecución</li>
+                    <li>Promesas, async y await</li>
+                    <li>fetch y respuesta.json()</li>
+                    <li>try / catch / finally</li>
+                    <li>Estado de carga y mensajes de error</li>
+                </ul>
+                <p>
+                    Archivos: <code>app.js</code>, <code>productos.json</code>.
+                    Ábrelos en VS Code: los comentarios explican cada ejemplo.
+                </p>
+            </section>
+
+            <section>
+                <h2>Pedir datos con fetch</h2>
+                <div class="demo">
+                    <p>
+                        <button id="btn-cargar" type="button">
+                            Cargar productos
+                        </button>
+                        <button id="btn-error" type="button" class="secondary">
+                            Probar un error
+                        </button>
+                    </p>
+                    <p id="estado">
+                        Pulsa un botón para pedir los datos de
+                        <code>productos.json</code>.
+                    </p>
+                    <ul id="lista-productos"></ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>Salida del programa</h2>
+                <p>
+                    Mientras usas la página, aquí aparece lo que imprime el
+                    programa. Abre también la consola con <kbd>F12</kbd>.
+                </p>
+                <pre id="salida"></pre>
+            </section>
+        </main>
+
+        <footer>
+            <p>
+                <small
+                    >Programación Web 1 · Guía práctica de JavaScript ·
+                    UCEVA</small
+                >
+            </p>
+        </footer>
+    </body>
+</html>

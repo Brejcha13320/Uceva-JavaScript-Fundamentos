@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Taller de JavaScript · Ejercicios</title>
+        <meta
+            name="description"
+            content="Taller evaluable de JavaScript: 15 ejercicios por bloques."
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+        />
+    </head>
+
+    <body>
+        <header class="container">
+            <nav>
+                <ul>
+                    <li><a href="../../index.html">← Índice</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#ejercicios">Ejercicios</a></li>
+                    <li><a href="#git">Ramas y commits</a></li>
+                    <li><a href="#rubrica">Rúbrica</a></li>
+                    <li><a href="#entrega">Entrega</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="container">
+            <section>
+                <h1>Taller de JavaScript: ejercicios</h1>
+                <p>
+                    El taller es un listado de 15 ejercicios organizados en
+                    cinco bloques. Cada ejercicio practica un tema por separado,
+                    en el mismo orden de los módulos de la guía práctica, y se
+                    resuelve en su propio archivo. No se construye una
+                    aplicación completa: el objetivo es dominar cada concepto.
+                </p>
+                <p>
+                    Los ejercicios 1 a 12 muestran sus resultados en la consola;
+                    los ejercicios 13 a 15 trabajan sobre la página.
+                </p>
+            </section>
+
+            <section>
+                <h2>Cómo empezar</h2>
+                <ol>
+                    <li>
+                        Uno de los integrantes crea en GitHub un repositorio
+                        público y agrega a los demás como colaboradores.
+                    </li>
+                    <li>
+                        Copia en la raíz del repositorio
+                        <strong>todo el contenido</strong> de la carpeta
+                        <a href="plantilla/index.html"><code>plantilla</code></a
+                        >, sin cambiar nombres de archivos ni ids.
+                    </li>
+                    <li>
+                        Abre <code>index.html</code> con Live Server y la
+                        consola (<kbd>F12</kbd>). Ya verás el título de cada
+                        ejercicio.
+                    </li>
+                    <li>
+                        Cada archivo de <code>js/ejercicios/</code> trae el
+                        enunciado en comentarios y los datos del ejercicio.
+                        Escribe tu solución debajo.
+                    </li>
+                </ol>
+                <pre><code>├── index.html
+├── README.md
+├── css/
+│   └── styles.css
+└── js/
+    ├── consola.js              No se modifica
+    ├── cuenta-bancaria.js      Ejercicio 12
+    └── ejercicios/
+        ├── 01-ficha-personal.js
+        ├── …
+        └── 15-usuarios-api.js</code></pre>
+            </section>
+
+            <section>
+                <h2>Reglas para todos los ejercicios</h2>
+                <ul>
+                    <li>
+                        Cada ejercicio se resuelve en su archivo. No cambies los
+                        nombres de los archivos ni los ids de
+                        <code>index.html</code>.
+                    </li>
+                    <li>
+                        <code>const</code> por defecto, <code>let</code> solo si
+                        el valor cambia y nunca <code>var</code>. Compara con
+                        <code>===</code>.
+                    </li>
+                    <li>
+                        Nombres claros en camelCase. Cuando el enunciado pide
+                        una función, debe <strong>retornar</strong> el
+                        resultado.
+                    </li>
+                    <li>
+                        Muestra cada resultado con <code>console.log</code> y un
+                        texto que diga qué es. Ejemplo:
+                        <code>console.log("Promedio:", promedio)</code>.
+                    </li>
+                    <li>Comenta las partes importantes de tu solución.</li>
+                    <li>La consola no debe mostrar errores.</li>
+                </ul>
+            </section>
+
+            <section id="ejercicios">
+                <h2>Ejercicios</h2>
+
+                <h3>Bloque A · Fundamentos</h3>
+                <p>
+                    <small>Repasa los módulos 1 a 6 de la guía práctica.</small>
+                </p>
+
+                <article>
+                    <header>
+                        <h4>1. Ficha personal</h4>
+                        <p>
+                            <code>js/ejercicios/01-ficha-personal.js</code> ·
+                            Módulos 1 y 3
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Declara con <code>const</code> tu nombre, tu
+                            programa académico y tu año de nacimiento.
+                        </li>
+                        <li>
+                            Declara con <code>let</code> la cantidad de materias
+                            que cursas y luego aumenta su valor en 1.
+                        </li>
+                        <li>
+                            Calcula tu edad aproximada con el año actual:
+                            <code>new Date().getFullYear()</code>.
+                        </li>
+                        <li>
+                            Muestra una ficha de varias líneas con un template
+                            literal.
+                        </li>
+                        <li>
+                            Muestra el tipo de cada dato con
+                            <code>typeof</code>.
+                        </li>
+                    </ul>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>2. Calculadora</h4>
+                        <p>
+                            <code>js/ejercicios/02-calculadora.js</code> ·
+                            Módulos 4 y 6
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Crea la función
+                            <code>calculadora(a, b, operador)</code> que reciba
+                            dos números y un operador (<code>"+"</code>,
+                            <code>"-"</code>, <code>"*"</code> o
+                            <code>"/"</code>) y <strong>retorne</strong> el
+                            resultado.
+                        </li>
+                        <li>
+                            Usa <code>switch</code> para elegir la operación.
+                        </li>
+                        <li>
+                            Si se intenta dividir entre 0, retorna
+                            <code>"No se puede dividir entre 0"</code>.
+                        </li>
+                        <li>
+                            Si el operador no es válido, retorna
+                            <code>"Operador no válido"</code>.
+                        </li>
+                        <li>
+                            Muestra un ejemplo de cada caso. Ejemplo:
+                            <code>calculadora(10, 5, "+")</code> →
+                            <code>15</code>.
+                        </li>
+                    </ul>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>3. Clasificador de notas</h4>
+                        <p>
+                            <code>js/ejercicios/03-clasificador-notas.js</code>
+                            · Módulos 4 y 6
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Crea la función
+                            <code>clasificarNota(nota)</code> que retorne el
+                            desempeño en la escala de 0 a 5:
+                            <code>"Superior"</code> (4.6 o más),
+                            <code>"Alto"</code> (4.0 o más),
+                            <code>"Básico"</code> (3.0 o más) y
+                            <code>"Bajo"</code> (menos de 3.0).
+                        </li>
+                        <li>
+                            Si la nota es menor que 0 o mayor que 5, retorna
+                            <code>"Nota no válida"</code>.
+                        </li>
+                        <li>
+                            Crea la función flecha
+                            <code>estaAprobado(nota)</code> que retorne
+                            <code>true</code> o <code>false</code> (se aprueba
+                            con 3.0).
+                        </li>
+                        <li>
+                            Recorre el array <code>notas</code> y muestra para
+                            cada nota su desempeño y el texto
+                            <code>"Aprobó"</code> o <code>"Reprobó"</code> con
+                            un operador ternario.
+                        </li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const notas = [4.8, 3.2, 2.9, 4.0, 5.5, -1];</code></pre>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>4. Estadísticas con bucles</h4>
+                        <p>
+                            <code>js/ejercicios/04-estadisticas-bucles.js</code>
+                            · Módulo 5
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Resuelve este ejercicio
+                            <strong>solo con bucles</strong>, sin métodos de
+                            arrays como <code>reduce</code> o
+                            <code>Math.max</code>.
+                        </li>
+                        <li>
+                            Con un <code>for</code> clásico, muestra cada día
+                            así: <code>"Día 1: 28 °C"</code>.
+                        </li>
+                        <li>
+                            Con <code>for...of</code>, calcula la suma y el
+                            promedio (con dos decimales).
+                        </li>
+                        <li>
+                            Encuentra la temperatura más alta y la más baja.
+                        </li>
+                        <li>Cuenta cuántos días superaron los 30 °C.</li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const temperaturas = [28, 31, 33, 27, 30, 35, 29];</code></pre>
+                </article>
+
+                <h3>Bloque B · Textos, arrays y objetos</h3>
+                <p>
+                    <small>Repasa los módulos 3 a 8 de la guía práctica.</small>
+                </p>
+
+                <article>
+                    <header>
+                        <h4>5. Validador de contraseñas</h4>
+                        <p>
+                            <code>js/ejercicios/05-validar-contrasena.js</code>
+                            · Módulos 3, 5 y 6
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Crea la función
+                            <code>validarContrasena(usuario, contrasena)</code>
+                            que retorne un array con los problemas encontrados.
+                            Si la contraseña es válida, el array queda vacío.
+                        </li>
+                        <li>
+                            Reglas: al menos 8 caracteres; sin espacios; al
+                            menos un número (recorre el texto con
+                            <code>for...of</code> y usa
+                            <code>"0123456789".includes(caracter)</code>); y no
+                            puede contener el nombre de usuario, sin importar
+                            mayúsculas y minúsculas.
+                        </li>
+                        <li>
+                            Prueba la función con las contraseñas del array
+                            <code>pruebas</code> y muestra
+                            <code>"Contraseña válida"</code> o la lista de
+                            problemas de cada una.
+                        </li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const usuario = &quot;laura&quot;;
+const pruebas = [&quot;hola&quot;, &quot;Laura2026&quot;, &quot;mi clave 123&quot;, &quot;Segura2026&quot;, &quot;clavesinnumero&quot;];</code></pre>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>6. Lista de productos</h4>
+                        <p>
+                            <code>js/ejercicios/06-lista-productos.js</code> ·
+                            Módulo 7
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Agrega <code>"Monitor"</code> al final y
+                            <code>"Audífonos"</code> al inicio.
+                        </li>
+                        <li>
+                            Elimina el último elemento y muestra cuál se
+                            eliminó.
+                        </li>
+                        <li>
+                            Muestra si <code>"Mouse"</code> está en la lista y
+                            en qué posición.
+                        </li>
+                        <li>
+                            Reemplaza <code>"Teclado"</code> por
+                            <code>"Teclado mecánico"</code> usando su posición
+                            (<code>indexOf</code>).
+                        </li>
+                        <li>
+                            Muestra la lista final unida con
+                            <code>" | "</code> y su cantidad de elementos.
+                        </li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const productos = [&quot;Laptop&quot;, &quot;Mouse&quot;, &quot;Teclado&quot;];</code></pre>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>7. Ficha de estudiante</h4>
+                        <p>
+                            <code>js/ejercicios/07-ficha-estudiante.js</code> ·
+                            Módulo 8
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Cambia la edad, agrega una materia al array
+                            <code>materias</code> y agrega la propiedad
+                            <code>semestre</code>.
+                        </li>
+                        <li>
+                            Muestra la ciudad del acudiente (objeto anidado).
+                        </li>
+                        <li>Elimina la propiedad <code>telefono</code>.</li>
+                        <li>
+                            Recorre las propiedades con
+                            <code>Object.entries</code> y muéstralas como
+                            <code>"propiedad: valor"</code>.
+                        </li>
+                        <li>
+                            Convierte el objeto a texto con
+                            <code>JSON.stringify</code> y muestra el resultado y
+                            su tipo.
+                        </li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const estudiante = {
+    nombre: &quot;Laura&quot;,
+    edad: 20,
+    carrera: &quot;Ingeniería de Sistemas&quot;,
+    telefono: &quot;3001234567&quot;,
+    materias: [&quot;Matemáticas&quot;, &quot;Programación&quot;],
+    acudiente: { nombre: &quot;Marta&quot;, ciudad: &quot;Tuluá&quot; }
+};</code></pre>
+                </article>
+
+                <h3>Bloque C · Métodos de arrays</h3>
+                <p>
+                    <small
+                        >Repasa los módulos 9 y 10 de la guía práctica.</small
+                    >
+                </p>
+
+                <article>
+                    <header>
+                        <h4>8. Empleados</h4>
+                        <p>
+                            <code>js/ejercicios/08-empleados.js</code> · Módulo
+                            9
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Obtén con <code>filter</code> los empleados con
+                            salario mayor o igual a 4.000.000.
+                        </li>
+                        <li>
+                            Obtén con <code>map</code> un array con los nombres
+                            en mayúsculas.
+                        </li>
+                        <li>
+                            Calcula la nómina total con <code>reduce</code> y
+                            muéstrala con formato:
+                            <code>toLocaleString("es-CO")</code>.
+                        </li>
+                        <li>
+                            Busca con <code>find</code> al primer empleado del
+                            área <code>"Ventas"</code>.
+                        </li>
+                        <li>
+                            Responde con <code>some</code> si algún empleado
+                            gana menos de 2.000.000.
+                        </li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const empleados = [
+    { nombre: &quot;Ana&quot;, area: &quot;Sistemas&quot;, salario: 3000000 },
+    { nombre: &quot;Luis&quot;, area: &quot;Ventas&quot;, salario: 5000000 },
+    { nombre: &quot;Pedro&quot;, area: &quot;Ventas&quot;, salario: 1800000 },
+    { nombre: &quot;Sara&quot;, area: &quot;Gerencia&quot;, salario: 7000000 }
+];</code></pre>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>9. Estadísticas de ventas</h4>
+                        <p>
+                            <code>js/ejercicios/09-ventas.js</code> · Módulos 9
+                            y 10
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Calcula el total vendido con <code>reduce</code>.
+                        </li>
+                        <li>
+                            Encuentra la venta más alta con
+                            <code>Math.max</code> y el operador spread:
+                            <code>Math.max(...ventas)</code> (investiga cómo
+                            funciona).
+                        </li>
+                        <li>Calcula el promedio de ventas.</li>
+                        <li>
+                            Obtén con <code>filter</code> las ventas que superan
+                            el promedio.
+                        </li>
+                        <li>
+                            Crea con <code>map</code> un array nuevo con cada
+                            venta más el IVA del 19 %. Comprueba que el array
+                            original no cambió.
+                        </li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const ventas = [250000, 400000, 150000, 600000, 800000];</code></pre>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>10. Catálogo de libros</h4>
+                        <p>
+                            <code>js/ejercicios/10-catalogo-libros.js</code> ·
+                            Módulo 9
+                        </p>
+                    </header>
+                    <ul>
+                        <li>Encuentra el libro con id 2.</li>
+                        <li>Obtén solo los libros disponibles.</li>
+                        <li>
+                            Crea un array con los títulos de los libros
+                            disponibles, encadenando <code>filter</code> y
+                            <code>map</code>.
+                        </li>
+                        <li>
+                            Responde con <code>some</code> si hay algún libro de
+                            más de 1000 páginas.
+                        </li>
+                        <li>
+                            Calcula el total de páginas de los libros
+                            disponibles.
+                        </li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const libros = [
+    { id: 1, titulo: &quot;Eloquent JavaScript&quot;, paginas: 472, disponible: true },
+    { id: 2, titulo: &quot;Clean Code&quot;, paginas: 464, disponible: false },
+    { id: 3, titulo: &quot;Cien años de soledad&quot;, paginas: 496, disponible: true },
+    { id: 4, titulo: &quot;Don Quijote de la Mancha&quot;, paginas: 1376, disponible: false },
+    { id: 5, titulo: &quot;María&quot;, paginas: 320, disponible: true }
+];</code></pre>
+                </article>
+
+                <h3>Bloque D · Sintaxis moderna, clases y módulos</h3>
+                <p>
+                    <small
+                        >Repasa los módulos 10 y 11 de la guía práctica.</small
+                    >
+                </p>
+
+                <article>
+                    <header>
+                        <h4>11. Copias y desestructuración</h4>
+                        <p>
+                            <code
+                                >js/ejercicios/11-copias-desestructuracion.js</code
+                            >
+                            · Módulo 10
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            Crea una “copia” de <code>usuario</code> con
+                            <code>=</code> y cambia su nombre. Muestra ambos
+                            objetos.
+                        </li>
+                        <li>
+                            Crea una copia con spread, cambia su nombre y
+                            muestra ambos. Explica en un comentario por qué los
+                            resultados son distintos.
+                        </li>
+                        <li>
+                            Crea <code>usuarioActualizado</code> con spread,
+                            cambiando solo la edad.
+                        </li>
+                        <li>
+                            De <code>computador</code>, extrae
+                            <code>marca</code> y <code>ram</code> con
+                            desestructuración, renombra
+                            <code>almacenamiento</code> como <code>ssd</code> y
+                            da el valor por defecto <code>"Integrada"</code> a
+                            <code>tarjetaGrafica</code>.
+                        </li>
+                        <li>Muestra un texto con esos cuatro valores.</li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>const usuario = { nombre: &quot;Carlos&quot;, edad: 30 };
+const computador = { marca: &quot;Lenovo&quot;, procesador: &quot;Intel i7&quot;, ram: 16, almacenamiento: 512 };</code></pre>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>12. Cuenta bancaria</h4>
+                        <p>
+                            <code>js/ejercicios/12-cuenta-bancaria.js</code> ·
+                            Módulo 11
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            En <code>js/cuenta-bancaria.js</code>, crea y
+                            exporta la clase <code>CuentaBancaria</code> con las
+                            propiedades <code>titular</code> y
+                            <code>saldo</code> (saldo inicial 0 por defecto).
+                        </li>
+                        <li>
+                            Métodos: <code>depositar(monto)</code>,
+                            <code>retirar(monto)</code> y
+                            <code>consultar()</code>, que retorna un texto con
+                            el titular y el saldo con formato.
+                        </li>
+                        <li>
+                            <code>depositar</code> y <code>retirar</code> no
+                            aceptan montos menores o iguales a 0, y
+                            <code>retirar</code> no permite dejar el saldo en
+                            negativo: en esos casos muestran un mensaje de
+                            error.
+                        </li>
+                        <li>
+                            En <code>js/ejercicios/12-cuenta-bancaria.js</code>,
+                            importa la clase, crea dos cuentas y prueba todos
+                            los métodos, incluidos los casos de error.
+                        </li>
+                    </ul>
+                </article>
+
+                <h3>Bloque E · DOM, eventos y fetch</h3>
+                <p>
+                    <small
+                        >Repasa los módulos 12 a 14 de la guía práctica.</small
+                    >
+                </p>
+
+                <article>
+                    <header>
+                        <h4>13. Conversor de temperatura</h4>
+                        <p>
+                            <code
+                                >js/ejercicios/13-conversor-temperatura.js</code
+                            >
+                            · Módulos 12 y 13
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            En la página está la zona del ejercicio 13 con el
+                            campo <code>#celsius</code>, el botón
+                            <code>#btn-convertir</code> y el párrafo
+                            <code>#resultado-temperatura</code>.
+                        </li>
+                        <li>
+                            Al hacer clic en el botón, lee el valor, conviértelo
+                            a número y calcula los grados Fahrenheit: °F = °C ×
+                            9 / 5 + 32.
+                        </li>
+                        <li>
+                            Muestra el resultado en el párrafo con un decimal.
+                            Ejemplo: <code>"25 °C = 77.0 °F"</code>.
+                        </li>
+                        <li>
+                            Si el campo está vacío o no es un número, muestra
+                            <code>"Escribe un número válido"</code> y agrega la
+                            clase <code>error</code> al párrafo. Quítala cuando
+                            el resultado sea correcto.
+                        </li>
+                    </ul>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>14. Lista de compras</h4>
+                        <p>
+                            <code>js/ejercicios/14-lista-compras.js</code> ·
+                            Módulos 12 y 13
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            En la página está la zona del ejercicio 14 con el
+                            formulario <code>#form-compras</code>, el campo
+                            <code>#producto</code>, el mensaje
+                            <code>#error-producto</code>, la lista
+                            <code>#lista-compras</code> y el párrafo
+                            <code>#total-compras</code>.
+                        </li>
+                        <li>
+                            Al enviar el formulario (<code>submit</code>), evita
+                            que la página se recargue.
+                        </li>
+                        <li>
+                            Si el producto tiene menos de 2 caracteres o ya está
+                            en la lista (sin importar mayúsculas), muestra el
+                            error en <code>#error-producto</code>.
+                        </li>
+                        <li>
+                            Si es válido, agrégalo al array
+                            <code>compras</code> y vuelve a dibujar la lista con
+                            una función <code>mostrarCompras()</code>.
+                        </li>
+                        <li>
+                            Cada elemento de la lista tiene un botón “Eliminar”
+                            que lo quita del array y vuelve a dibujar la lista.
+                        </li>
+                        <li>
+                            Muestra cuántos productos hay en
+                            <code>#total-compras</code> y limpia el campo
+                            después de agregar.
+                        </li>
+                    </ul>
+                    <p>Datos (ya incluidos en el archivo):</p>
+                    <pre><code>let compras = [];</code></pre>
+                </article>
+
+                <article>
+                    <header>
+                        <h4>15. Usuarios desde una API</h4>
+                        <p>
+                            <code>js/ejercicios/15-usuarios-api.js</code> ·
+                            Módulo 14
+                        </p>
+                    </header>
+                    <ul>
+                        <li>
+                            En la página está la zona del ejercicio 15 con el
+                            botón <code>#btn-usuarios</code>, el párrafo
+                            <code>#estado-usuarios</code> y la lista
+                            <code>#lista-usuarios</code>.
+                        </li>
+                        <li>
+                            Al hacer clic en el botón, pide los usuarios de
+                            <code
+                                >https://jsonplaceholder.typicode.com/users</code
+                            >
+                            con <code>fetch</code>, <code>async</code> y
+                            <code>await</code>.
+                        </li>
+                        <li>
+                            Mientras llegan los datos, muestra
+                            <code>"Cargando…"</code> en
+                            <code>#estado-usuarios</code>.
+                        </li>
+                        <li>
+                            Muestra en la lista el nombre, el correo y la ciudad
+                            (<code>address.city</code>) de cada usuario y, al
+                            final, cuántos usuarios se cargaron.
+                        </li>
+                        <li>
+                            Revisa <code>respuesta.ok</code> y maneja los
+                            errores con <code>try</code> / <code>catch</code>,
+                            mostrando un mensaje claro. Pruébalo con una URL
+                            incorrecta.
+                        </li>
+                    </ul>
+                </article>
+            </section>
+
+            <section id="git">
+                <h2>Ramas, commits y publicación</h2>
+
+                <article>
+                    <header>
+                        <h3>Rama principal y ramas de trabajo</h3>
+                    </header>
+                    <p>
+                        El repositorio trabaja con una
+                        <strong>rama principal</strong> (<code>main</code> o
+                        <code>master</code>): es la que se publica en GitHub
+                        Pages y la única que se califica. Nadie trabaja
+                        directamente sobre ella. Cada integrante resuelve sus
+                        ejercicios en su propia rama, una por ejercicio o por
+                        bloque, con el estándar:
+                    </p>
+                    <pre><code>feature/&lt;código-de-estudiante&gt;-&lt;descripción&gt;
+
+feature/220123456-ejercicio-03
+feature/220789012-bloque-c</code></pre>
+                    <ul>
+                        <li>
+                            Sugerencia de reparto: un integrante resuelve los
+                            ejercicios impares y el otro los pares.
+                        </li>
+                        <li>
+                            Crea cada rama desde la rama principal actualizada:
+                            <code>git switch main</code> y
+                            <code>git pull</code>.
+                        </li>
+                        <li>
+                            Al terminar un ejercicio o un bloque, haz merge de
+                            tu rama a la rama principal y sube los cambios con
+                            <code>git push</code>.
+                        </li>
+                        <li>
+                            Sube también tu rama a GitHub (<code
+                                >git push -u origin &lt;rama&gt;</code
+                            >) para que en el repositorio se vean las ramas de
+                            todos los integrantes.
+                        </li>
+                        <li>
+                            Como cada ejercicio está en su propio archivo, casi
+                            no habrá conflictos al hacer merge.
+                        </li>
+                    </ul>
+                </article>
+
+                <article>
+                    <header>
+                        <h3>Commits</h3>
+                    </header>
+                    <p>
+                        Todos los commits siguen el estándar
+                        <strong>Conventional Commits</strong> visto en clase:
+                        <code>tipo: descripción</code>, en minúscula y en
+                        infinitivo.
+                    </p>
+                    <pre><code>chore: agregar plantilla del taller
+feat: resolver ejercicio 3 clasificador de notas
+feat: resolver ejercicio 8 con filter, map y reduce
+fix: validar división entre cero en la calculadora</code></pre>
+                    <ul>
+                        <li>
+                            Al menos un commit por ejercicio: no subir todo el
+                            taller en un solo commit.
+                        </li>
+                        <li>
+                            Cada integrante hace commits desde su propia cuenta
+                            de GitHub.
+                        </li>
+                        <li>
+                            No se aceptan mensajes genéricos como
+                            <code>cambios</code>, <code>avance</code> o
+                            <code>final</code>.
+                        </li>
+                    </ul>
+                </article>
+
+                <article>
+                    <header>
+                        <h3>Publicación en GitHub Pages</h3>
+                    </header>
+                    <ol>
+                        <li>El repositorio debe ser público.</li>
+                        <li>
+                            En GitHub, entra a
+                            <strong>Settings → Pages</strong>.
+                        </li>
+                        <li>
+                            En <strong>Source</strong> elige
+                            <strong>Deploy from a branch</strong>.
+                        </li>
+                        <li>
+                            En <strong>Branch</strong> elige tu rama principal y
+                            la carpeta <code>/ (root)</code>. Pulsa
+                            <strong>Save</strong>.
+                        </li>
+                        <li>
+                            Espera unos minutos y abre el enlace: debe mostrar
+                            la salida de todos los ejercicios.
+                        </li>
+                    </ol>
+                    <p>
+                        <small
+                            ><strong>Importante:</strong> GitHub Pages distingue
+                            mayúsculas y minúsculas. Si un archivo carga en tu
+                            computador pero no en GitHub Pages, revisa que el
+                            nombre y la ruta coincidan exactamente.</small
+                        >
+                    </p>
+                </article>
+            </section>
+
+            <section id="rubrica">
+                <h2>Rúbrica de evaluación</h2>
+                <div class="overflow-auto">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Criterio</th>
+                                <th scope="col">Ejercicios (valor)</th>
+                                <th scope="col">Valor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Fundamentos</td>
+                                <td>
+                                    Ejercicios 1 (0,25) · 2 (0,25) · 3 (0,25) ·
+                                    4 (0,25)
+                                </td>
+                                <td>1,0</td>
+                            </tr>
+                            <tr>
+                                <td>Textos, arrays y objetos</td>
+                                <td>
+                                    Ejercicios 5 (0,25) · 6 (0,25) · 7 (0,25)
+                                </td>
+                                <td>0,75</td>
+                            </tr>
+                            <tr>
+                                <td>Métodos de arrays</td>
+                                <td>Ejercicios 8 (0,3) · 9 (0,3) · 10 (0,3)</td>
+                                <td>0,9</td>
+                            </tr>
+                            <tr>
+                                <td>Sintaxis moderna, clases y módulos</td>
+                                <td>Ejercicios 11 (0,3) · 12 (0,4)</td>
+                                <td>0,7</td>
+                            </tr>
+                            <tr>
+                                <td>DOM, eventos y fetch</td>
+                                <td>
+                                    Ejercicios 13 (0,3) · 14 (0,45) · 15 (0,4)
+                                </td>
+                                <td>1,15</td>
+                            </tr>
+                            <tr>
+                                <td>Repositorio y buenas prácticas</td>
+                                <td>
+                                    Ramas y commits con los estándares, merges a
+                                    la rama principal de todos los integrantes,
+                                    contribuciones equilibradas, README
+                                    completo, sitio en GitHub Pages, const/let,
+                                    nombres claros y consola sin errores.
+                                </td>
+                                <td>0,5</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <th scope="row" colspan="2">Total</th>
+                                <td><strong>5,0</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                <p>
+                    <small
+                        >Cada ejercicio se califica como completo (100 %),
+                        parcial (50 %) o no cumple (0 %): está completo cuando
+                        cumple todos los puntos de su enunciado y muestra
+                        resultados correctos. El trabajo debe ser propio de sus
+                        integrantes: el código copiado de otro trabajo se
+                        califica con 0 en ambos trabajos. Cada integrante debe
+                        poder explicar cualquier ejercicio.</small
+                    >
+                </p>
+            </section>
+
+            <section id="entrega">
+                <h2>Entrega</h2>
+                <ul>
+                    <li>
+                        La modalidad de trabajo (número de integrantes) será
+                        indicada por el docente.
+                    </li>
+                    <li>
+                        Completa el <code>README.md</code> con los integrantes y
+                        el enlace de GitHub Pages, y los nombres de los
+                        integrantes en <code>index.html</code>.
+                    </li>
+                    <li>
+                        Antes de la fecha indicada por el docente, sube a la
+                        plataforma del curso un PDF con, cada uno por separado:
+                        <ul>
+                            <li>
+                                Los nombres completos de todos los integrantes.
+                            </li>
+                            <li>El enlace del repositorio.</li>
+                            <li>El enlace de GitHub Pages.</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p>
+                    Solo se califica el código que esté en la rama principal
+                    (<code>main</code> o <code>master</code>) y publicado en
+                    GitHub Pages en la fecha de entrega. Lo que quede en ramas
+                    sin integrar no se tiene en cuenta.
+                </p>
+            </section>
+        </main>
+
+        <footer class="container">
+            <hr />
+            <p>
+                <small
+                    >Programación Web 1 · Taller de JavaScript · Unidad Central
+                    del Valle del Cauca</small
+                >
+            </p>
+        </footer>
+    </body>
+</html>

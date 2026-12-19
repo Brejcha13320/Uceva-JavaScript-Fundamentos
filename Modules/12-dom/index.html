@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Módulo 12 · El DOM: seleccionar y modificar</title>
+        <meta
+            name="description"
+            content="Cambiar la página desde JavaScript."
+        />
+        <!-- Toda la explicación de este módulo está en los comentarios de app.js -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"
+        />
+        <link rel="stylesheet" href="../utils/styles.css" />
+        <!-- consola.js copia en esta página lo que se imprime en la consola -->
+        <script src="../utils/consola.js" defer></script>
+        <script src="app.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <p><a href="../../index.html">← Volver al índice</a></p>
+            <h1>Módulo 12 · El DOM: seleccionar y modificar</h1>
+            <p>Cambiar la página desde JavaScript.</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>En este módulo</h2>
+                <ul>
+                    <li>querySelector y querySelectorAll</li>
+                    <li>textContent</li>
+                    <li>classList</li>
+                    <li>style y atributos</li>
+                    <li>createElement, append y remove</li>
+                    <li>Mostrar un array en la página</li>
+                </ul>
+                <p>
+                    Archivos: <code>app.js</code>. Ábrelos en VS Code: los
+                    comentarios explican cada ejemplo.
+                </p>
+            </section>
+
+            <section>
+                <h2>Zona de ejemplo</h2>
+                <p>
+                    Todo lo que ves en el recuadro ya fue modificado por
+                    <code>app.js</code>. Compara con el HTML de este archivo.
+                </p>
+                <div class="demo" id="demo">
+                    <h3 id="titulo">Título original del HTML</h3>
+                    <p class="mensaje">Primer párrafo original.</p>
+                    <p class="mensaje">Segundo párrafo original.</p>
+                    <p><a id="enlace" href="#">Enlace sin destino</a></p>
+                    <p id="temporal">
+                        Este párrafo existe en el HTML, pero JavaScript lo
+                        elimina.
+                    </p>
+                    <h3>Productos</h3>
+                    <ul id="lista-productos">
+                        <li>(JavaScript reemplaza esta lista)</li>
+                    </ul>
+                    <p id="resumen"></p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Salida del programa</h2>
+                <p>
+                    Mientras usas la página, aquí aparece lo que imprime el
+                    programa. Abre también la consola con <kbd>F12</kbd>.
+                </p>
+                <pre id="salida"></pre>
+            </section>
+        </main>
+
+        <footer>
+            <p>
+                <small
+                    >Programación Web 1 · Guía práctica de JavaScript ·
+                    UCEVA</small
+                >
+            </p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Guía práctica de JavaScript · Programación Web 1</title>
+        <meta
+            name="description"
+            content="Módulos prácticos de JavaScript del curso Programación Web 1 de la UCEVA."
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+        />
+    </head>
+
+    <body>
+        <header class="container">
+            <h1>Guía práctica de JavaScript</h1>
+            <p>Programación Web 1 · Facultad de Ingeniería · UCEVA</p>
+        </header>
+
+        <main class="container">
+            <section>
+                <h2>Cómo usar esta guía</h2>
+                <p>
+                    Cada módulo es una carpeta con una página
+                    <code>index.html</code> y un archivo <code>app.js</code>,
+                    donde está toda la explicación en comentarios. Abre la
+                    página en el navegador y el <code>app.js</code> en VS Code:
+                    lee cada bloque, <strong>cambia los valores</strong>, guarda
+                    y observa el resultado. Recorre los módulos en orden: cada
+                    uno se apoya en los anteriores.
+                </p>
+                <p>
+                    La salida del programa aparece en la consola del navegador
+                    (<kbd>F12</kbd> → <em>Console</em>) y también al final de
+                    cada página. Cada <code>app.js</code> termina con dos
+                    apartados:
+                </p>
+                <ul>
+                    <li>
+                        <strong>⚠ Errores comunes:</strong> lo que más falla al
+                        empezar.
+                    </li>
+                    <li>
+                        <strong>🔎 Para profundizar:</strong> recursos y temas
+                        para investigar por tu cuenta.
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Antes de empezar</h2>
+                <ol>
+                    <li>
+                        Instala
+                        <a href="https://code.visualstudio.com/"
+                            >Visual Studio Code</a
+                        >
+                        y su extensión <strong>Live Server</strong>.
+                    </li>
+                    <li>
+                        Abre esta carpeta en VS Code con
+                        <em>Archivo → Abrir carpeta</em>.
+                    </li>
+                    <li>
+                        Abre el <code>index.html</code> de un módulo con clic
+                        derecho → <em>Open with Live Server</em>. Los módulos 11
+                        y 14 solo funcionan así.
+                    </li>
+                    <li>
+                        Pon VS Code y el navegador lado a lado: cada vez que
+                        guardes, la página se actualiza sola.
+                    </li>
+                    <li>
+                        Mantén abierta la consola (<kbd>F12</kbd>): ahí aparecen
+                        los resultados y los errores.
+                    </li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>Módulos</h2>
+                <h3>Parte 1 · El lenguaje</h3>
+                <p>Módulos 1 a 11: se trabajan con la consola.</p>
+                <h3>Parte 2 · JavaScript en la página</h3>
+                <p>Módulos 12 a 14: el DOM, los eventos y la carga de datos.</p>
+                <div class="overflow-auto">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">#</th>
+                                <th scope="col">Tema</th>
+                                <th scope="col">Lo esencial</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>
+                                    <a
+                                        href="Modules/01-variables-tipos/index.html"
+                                        >Variables y tipos de datos</a
+                                    >
+                                </td>
+                                <td>console.log, const, let, tipos, typeof</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>
+                                    <a
+                                        href="Modules/02-operadores-conversion/index.html"
+                                        >Operadores y conversión de tipos</a
+                                    >
+                                </td>
+                                <td>
+                                    Aritméticos, ===, &amp;&amp;, ||, Number(),
+                                    NaN, truthy/falsy
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>
+                                    <a href="Modules/03-textos/index.html"
+                                        >Textos y template literals</a
+                                    >
+                                </td>
+                                <td>
+                                    Template literals, métodos de texto, formato
+                                    de precios
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>
+                                    <a
+                                        href="Modules/04-condicionales/index.html"
+                                        >Condicionales</a
+                                    >
+                                </td>
+                                <td>if, else if, ternario, switch</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>
+                                    <a href="Modules/05-bucles/index.html"
+                                        >Bucles</a
+                                    >
+                                </td>
+                                <td>for, while, for...of, acumuladores</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>
+                                    <a href="Modules/06-funciones/index.html"
+                                        >Funciones</a
+                                    >
+                                </td>
+                                <td>
+                                    Parámetros, return, funciones flecha,
+                                    callbacks
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>
+                                    <a href="Modules/07-arrays/index.html"
+                                        >Arrays</a
+                                    >
+                                </td>
+                                <td>Índices, push, pop, includes, recorrer</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>
+                                    <a href="Modules/08-objetos/index.html"
+                                        >Objetos y JSON</a
+                                    >
+                                </td>
+                                <td>
+                                    Propiedades, arrays de objetos,
+                                    Object.entries, JSON
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td>
+                                    <a
+                                        href="Modules/09-metodos-arrays/index.html"
+                                        >Métodos de arrays</a
+                                    >
+                                </td>
+                                <td>
+                                    forEach, map, filter, find, some, reduce
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td>
+                                    <a
+                                        href="Modules/10-spread-desestructuracion/index.html"
+                                        >Referencias, spread y
+                                        desestructuración</a
+                                    >
+                                </td>
+                                <td>
+                                    Referencias, ..., desestructuración, ?. y ??
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td>
+                                    <a
+                                        href="Modules/11-clases-modulos/index.html"
+                                        >Clases y módulos</a
+                                    >
+                                </td>
+                                <td>class, constructor, new, export, import</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>
+                                    <a href="Modules/12-dom/index.html"
+                                        >El DOM: seleccionar y modificar</a
+                                    >
+                                </td>
+                                <td>
+                                    querySelector, textContent, classList,
+                                    createElement
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>13</td>
+                                <td>
+                                    <a href="Modules/13-eventos/index.html"
+                                        >Eventos</a
+                                    >
+                                </td>
+                                <td>
+                                    click, input, change, submit, preventDefault
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>14</td>
+                                <td>
+                                    <a
+                                        href="Modules/14-asincronia-fetch/index.html"
+                                        >Asincronía y fetch</a
+                                    >
+                                </td>
+                                <td>
+                                    setTimeout, async/await, fetch, try/catch
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>Taller y ejercicios en clase</h2>
+                <ul>
+                    <li>
+                        <a href="Tasks/taller/index.html"
+                            >Taller de JavaScript</a
+                        >: el taller evaluable, un listado de 15 ejercicios por
+                        bloques, con la plantilla, la forma de entrega y la
+                        rúbrica.
+                    </li>
+                    <li>
+                        <a href="Tasks/clase/index.html">Ejercicios en clase</a
+                        >: cinco ejercicios de lógica, arrays y objetos que se
+                        resuelven en clase con el docente. No hacen parte del
+                        taller.
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Recursos para seguir aprendiendo</h2>
+                <ul>
+                    <li>
+                        <a
+                            href="https://developer.mozilla.org/es/docs/Web/JavaScript"
+                            >MDN Web Docs: JavaScript</a
+                        >: la referencia técnica más completa.
+                    </li>
+                    <li>
+                        <a href="https://es.javascript.info/">javascript.info</a
+                        >: tutorial moderno en español, de lo básico a lo
+                        avanzado.
+                    </li>
+                    <li>
+                        <a href="https://www.freecodecamp.org/espanol/"
+                            >freeCodeCamp</a
+                        >: cursos gratuitos con ejercicios.
+                    </li>
+                    <li>
+                        <a href="https://jsonplaceholder.typicode.com/"
+                            >JSONPlaceholder</a
+                        >: una API de prueba para practicar con fetch.
+                    </li>
+                </ul>
+                <p>
+                    Después de JavaScript viene Angular: todo lo de esta guía,
+                    sobre todo los módulos 6, 9, 10, 11 y 14, se usa allí a
+                    diario.
+                </p>
+            </section>
+        </main>
+
+        <footer class="container">
+            <p>
+                <small
+                    >Programación Web 1 · Unidad Central del Valle del
+                    Cauca</small
+                >
+            </p>
+        </footer>
+    </body>
+</html>

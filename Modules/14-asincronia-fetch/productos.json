@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nombre": "Café de Tuluá",
+        "precio": 8000,
+        "categoria": "Bebidas"
+    },
+    {
+        "id": 2,
+        "nombre": "Arepa de choclo",
+        "precio": 5000,
+        "categoria": "Comidas"
+    },
+    {
+        "id": 3,
+        "nombre": "Jugo de mora",
+        "precio": 6000,
+        "categoria": "Bebidas"
+    },
+    {
+        "id": 4,
+        "nombre": "Pandebono",
+        "precio": 2500,
+        "categoria": "Panadería"
+    },
+    { "id": 5, "nombre": "Empanada", "precio": 3000, "categoria": "Comidas" }
+]

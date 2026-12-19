@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Taller de JavaScript · Programación Web 1</title>
+        <meta
+            name="description"
+            content="Solución del taller de ejercicios de JavaScript."
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"
+        />
+        <link rel="stylesheet" href="css/styles.css" />
+        <!-- consola.js copia en esta página lo que se imprime en la consola -->
+        <script src="js/consola.js" defer></script>
+        <!-- Cada ejercicio está en su propio archivo. type="module" permite usar
+         import y export, y evita que las variables de un ejercicio choquen
+         con las de otro. -->
+        <script src="js/ejercicios/01-ficha-personal.js" type="module"></script>
+        <script src="js/ejercicios/02-calculadora.js" type="module"></script>
+        <script
+            src="js/ejercicios/03-clasificador-notas.js"
+            type="module"
+        ></script>
+        <script
+            src="js/ejercicios/04-estadisticas-bucles.js"
+            type="module"
+        ></script>
+        <script
+            src="js/ejercicios/05-validar-contrasena.js"
+            type="module"
+        ></script>
+        <script
+            src="js/ejercicios/06-lista-productos.js"
+            type="module"
+        ></script>
+        <script
+            src="js/ejercicios/07-ficha-estudiante.js"
+            type="module"
+        ></script>
+        <script src="js/ejercicios/08-empleados.js" type="module"></script>
+        <script src="js/ejercicios/09-ventas.js" type="module"></script>
+        <script
+            src="js/ejercicios/10-catalogo-libros.js"
+            type="module"
+        ></script>
+        <script
+            src="js/ejercicios/11-copias-desestructuracion.js"
+            type="module"
+        ></script>
+        <script
+            src="js/ejercicios/12-cuenta-bancaria.js"
+            type="module"
+        ></script>
+        <script
+            src="js/ejercicios/13-conversor-temperatura.js"
+            type="module"
+        ></script>
+        <script src="js/ejercicios/14-lista-compras.js" type="module"></script>
+        <script src="js/ejercicios/15-usuarios-api.js" type="module"></script>
+    </head>
+
+    <body>
+        <header>
+            <h1>Taller de JavaScript</h1>
+            <p>Programación Web 1 · UCEVA</p>
+            <p>
+                <strong>Integrantes:</strong> escribe aquí los nombres
+                completos.
+            </p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Ejercicio 13 · Conversor de temperatura</h2>
+                <div class="demo">
+                    <label for="celsius">Grados Celsius</label>
+                    <input type="text" id="celsius" placeholder="Ej.: 25" />
+                    <button id="btn-convertir" type="button">Convertir</button>
+                    <p id="resultado-temperatura"></p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Ejercicio 14 · Lista de compras</h2>
+                <div class="demo">
+                    <form id="form-compras" novalidate>
+                        <label for="producto">Producto</label>
+                        <input
+                            type="text"
+                            id="producto"
+                            placeholder="Ej.: Arroz"
+                        />
+                        <small id="error-producto" class="error"></small>
+                        <button type="submit">Agregar</button>
+                    </form>
+                    <ul id="lista-compras"></ul>
+                    <p id="total-compras"></p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Ejercicio 15 · Usuarios desde una API</h2>
+                <div class="demo">
+                    <button id="btn-usuarios" type="button">
+                        Cargar usuarios
+                    </button>
+                    <p id="estado-usuarios"></p>
+                    <ul id="lista-usuarios"></ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>Salida de los ejercicios</h2>
+                <p>
+                    Lo que se imprime con <code>console.log</code> aparece aquí
+                    y en la consola (<kbd>F12</kbd>).
+                </p>
+                <pre id="salida"></pre>
+            </section>
+        </main>
+
+        <footer>
+            <p><small>Programación Web 1 · Taller de JavaScript</small></p>
+        </footer>
+    </body>
+</html>

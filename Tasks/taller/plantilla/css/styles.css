@@ -1,0 +1,73 @@
+/* ================================================================
+   UTILIDAD DEL CURSO · styles.css
+   Estilos de la página del taller de JavaScript.
+   Pico CSS da el formato general; aquí solo se ajusta el panel de
+   salida y las zonas de ejemplo. No es parte del tema de los módulos.
+   ================================================================ */
+
+#salida {
+    min-height: 6rem;
+    max-height: 32rem;
+    overflow: auto;
+    padding: 1rem 1.25rem;
+    background: #1f1b2e;
+    color: #f8f8f2;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+#salida .linea {
+    display: block;
+    white-space: pre-wrap;
+}
+
+#salida .linea-titulo {
+    margin-top: 0.9rem;
+    color: #c792ea;
+    font-weight: bold;
+}
+
+#salida .linea-titulo:first-child {
+    margin-top: 0;
+}
+
+#salida .linea-warn {
+    color: #ffcb6b;
+}
+
+#salida .linea-error {
+    color: #ff8a80;
+}
+
+.demo {
+    padding: 1rem 1.25rem;
+    border: 2px dashed #b48ee0;
+    border-radius: 8px;
+}
+
+.oculto {
+    display: none;
+}
+
+.destacado {
+    background: #fff3b0;
+    color: #3a3838;
+}
+
+.tema-oscuro {
+    background: #1f1b2e;
+    color: #f8f8f2;
+}
+
+.tema-oscuro h3 {
+    color: #c792ea;
+}
+
+.error-campo {
+    color: #d83729;
+    font-size: 0.85rem;
+}
+
+.error {
+    color: #d83729;
+}

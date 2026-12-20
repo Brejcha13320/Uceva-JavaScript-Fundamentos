@@ -46,3 +46,7 @@ https://usuario.github.io/repositorio/
 
 Abre `index.html` con Live Server (clic derecho → _Open with Live Server_) y la consola del navegador (`F12`).
 Los ejercicios usan `type="module"`, así que no funcionan abriendo el archivo con doble clic.
+
+## Créditos
+
+- Favicon: logo de JavaScript de la comunidad, creado por Christopher Williams para JSConf ([voodootikigod/logo.js](https://github.com/voodootikigod/logo.js)), bajo licencia MIT. Ver `LICENSE-logo-js.txt`.

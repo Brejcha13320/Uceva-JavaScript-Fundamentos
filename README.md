@@ -103,6 +103,10 @@ Las páginas usan [Pico CSS](https://picocss.com/) desde un CDN para darles form
 - [freeCodeCamp en español](https://www.freecodecamp.org/espanol/)
 - [JSONPlaceholder](https://jsonplaceholder.typicode.com/): API de prueba para practicar con `fetch`
 
+## Créditos
+
+- Favicon: logo de JavaScript de la comunidad, creado por Christopher Williams para JSConf ([voodootikigod/logo.js](https://github.com/voodootikigod/logo.js)), bajo licencia MIT. Ver `LICENSE-logo-js.txt`.
+
 ## Autor
 
 Jesus David Mejia Vergara · Docente de Programación Web 1 · Facultad de Ingeniería, UCEVA.
